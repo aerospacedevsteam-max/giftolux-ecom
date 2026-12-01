@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Badge } from '@/components/common/Badge';
 import { Button } from '@/components/common/Button';
+import { ProductImage } from '@/components/common/ProductImage';
 import { useCart } from '@/context/CartContext';
 import { useToast } from '@/context/ToastContext';
 import { useUI } from '@/context/UIContext';
@@ -76,10 +77,11 @@ export function QuickViewModal() {
         </button>
 
         {/* Image */}
-        <div className="aspect-[3/4] w-full bg-[#F1ECE4]">
-          <img
+        <div className="aspect-square w-full bg-[#F1ECE4]">
+          <ProductImage
             src={product.images[0]}
-            alt={product.name}
+            alt={`${product.name} — ${product.categoryName} front view`}
+            loading="eager"
             className="h-full w-full object-cover object-center"
           />
         </div>

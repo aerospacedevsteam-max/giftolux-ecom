@@ -42,6 +42,9 @@ export interface Product {
   categoryId: string;
   categorySlug: string;
   categoryName: string;
+  subcategory?: string;
+  seoTitle?: string;
+  seoDescription?: string;
   collectionSlugs: string[];
   price: number;
   salePrice?: number;

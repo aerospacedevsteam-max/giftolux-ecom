@@ -46,8 +46,11 @@ export function HomePage() {
 
   const featuredCategories = categories.filter((c) => c.featured).slice(0, 6);
   const featuredCollections = collections;
-  const trendingProducts = products.filter((p) => p.featured).slice(0, 4);
-  const newArrivals = products.filter((p) => p.newArrival).slice(0, 4);
+  const trendingProducts = products.filter((p) => p.featured).slice(0, 8);
+  const newArrivals = [...products]
+    .filter((p) => p.newArrival)
+    .sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime())
+    .slice(0, 8);
   const bestSellers = products.filter((p) => p.bestSeller).slice(0, 4);
 
   const handleNewsletterSubmit = async (e: React.FormEvent) => {

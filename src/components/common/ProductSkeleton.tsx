@@ -1,7 +1,7 @@
 export function ProductSkeleton() {
   return (
     <div className="animate-pulse space-y-3">
-      <div className="aspect-[3/4] w-full bg-[#F1ECE4]" />
+      <div className="aspect-square w-full bg-[#F1ECE4]" />
       <div className="space-y-2 pt-1">
         <div className="h-3 w-1/3 bg-[#F1ECE4]" />
         <div className="h-4 w-3/4 bg-[#F1ECE4]" />

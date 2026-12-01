@@ -1,6 +1,7 @@
 import { Eye, Heart, ShoppingBag } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Badge } from '@/components/common/Badge';
+import { ProductImage } from '@/components/common/ProductImage';
 import { useCart } from '@/context/CartContext';
 import { useToast } from '@/context/ToastContext';
 import { useUI } from '@/context/UIContext';
@@ -52,11 +53,11 @@ export function ProductCard({ product }: ProductCardProps) {
 
   return (
     <article className="group flex flex-col">
-      <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#F1ECE4]">
+      <div className="relative aspect-square w-full overflow-hidden bg-[#F1ECE4]">
         <Link to={`/product/${product.slug}`} className="block h-full w-full">
-          <img
+          <ProductImage
             src={product.images[0]}
-            alt={product.name}
+            alt={`${product.name} — ${product.categoryName} front view`}
             loading="lazy"
             className={cn(
               'h-full w-full object-cover object-center transition-all duration-700 ease-out',
@@ -64,9 +65,9 @@ export function ProductCard({ product }: ProductCardProps) {
             )}
           />
           {secondaryImage && (
-            <img
+            <ProductImage
               src={secondaryImage}
-              alt={`${product.name} alternate view`}
+              alt={`${product.name} — side angle view`}
               loading="lazy"
               className="absolute inset-0 h-full w-full object-cover object-center opacity-0 transition-all duration-700 ease-out group-hover:scale-[1.03] group-hover:opacity-100"
             />

@@ -1,6 +1,7 @@
 import { ArrowRight, Search, X } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
+import { ProductImage } from '@/components/common/ProductImage';
 import { useUI } from '@/context/UIContext';
 import { useDebounce } from '@/hooks/useDebounce';
 import { productService } from '@/services/productService';
@@ -157,10 +158,10 @@ export function SearchModal() {
                     onClick={closeSearch}
                     className="group space-y-2"
                   >
-                    <div className="aspect-[3/4] overflow-hidden bg-[#F1ECE4]">
-                      <img
+                    <div className="aspect-square overflow-hidden bg-[#F1ECE4]">
+                      <ProductImage
                         src={product.images[0]}
-                        alt={product.name}
+                        alt={`${product.name} — ${product.categoryName}`}
                         className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
                       />
                     </div>

@@ -67,6 +67,7 @@ export const productService = {
           p.shortDescription.toLowerCase().includes(q) ||
           p.description.toLowerCase().includes(q) ||
           p.categoryName.toLowerCase().includes(q) ||
+          (p.subcategory ? p.subcategory.toLowerCase().includes(q) : false) ||
           p.sku.toLowerCase().includes(q),
       );
     }

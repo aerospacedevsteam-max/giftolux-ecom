@@ -1,5 +1,6 @@
 import { Minus, Plus, Trash2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { ProductImage } from '@/components/common/ProductImage';
 import { useCart } from '@/context/CartContext';
 import type { CartItem } from '@/types';
 import { formatPrice, getEffectivePrice } from '@/utils/format';
@@ -22,13 +23,13 @@ export function CartItemRow({ item, compact = false, onNavigate }: CartItemRowPr
         onClick={onNavigate}
         className={
           compact
-            ? 'h-24 w-20 shrink-0 overflow-hidden bg-[#F1ECE4]'
-            : 'h-32 w-24 shrink-0 overflow-hidden bg-[#F1ECE4] sm:h-36 sm:w-28'
+            ? 'h-20 w-20 shrink-0 overflow-hidden bg-[#F1ECE4]'
+            : 'h-28 w-28 shrink-0 overflow-hidden bg-[#F1ECE4] sm:h-32 sm:w-32'
         }
       >
-        <img
+        <ProductImage
           src={item.product.images[0]}
-          alt={item.product.name}
+          alt={`${item.product.name} — ${item.selectedColor.name}`}
           className="h-full w-full object-cover object-center transition-transform duration-500 hover:scale-105"
         />
       </Link>

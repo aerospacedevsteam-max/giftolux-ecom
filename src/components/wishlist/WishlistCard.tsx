@@ -1,6 +1,7 @@
 import { ShoppingBag, Trash2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Button } from '@/components/common/Button';
+import { ProductImage } from '@/components/common/ProductImage';
 import { useCart } from '@/context/CartContext';
 import { useToast } from '@/context/ToastContext';
 import { useUI } from '@/context/UIContext';
@@ -29,11 +30,11 @@ export function WishlistCard({ item }: { item: WishlistItem }) {
 
   return (
     <article className="group flex flex-col border border-[#DFD8CC] bg-[#FAF8F5]">
-      <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#F1ECE4]">
+      <div className="relative aspect-square w-full overflow-hidden bg-[#F1ECE4]">
         <Link to={`/product/${product.slug}`} className="block h-full w-full">
-          <img
+          <ProductImage
             src={product.images[0]}
-            alt={product.name}
+            alt={`${product.name} — ${product.categoryName}`}
             className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
           />
         </Link>

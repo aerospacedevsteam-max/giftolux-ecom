@@ -4,6 +4,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { Badge } from '@/components/common/Badge';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { Button } from '@/components/common/Button';
+import { ProductImage } from '@/components/common/ProductImage';
 import { ProductGrid } from '@/components/products/ProductGrid';
 import { useCart } from '@/context/CartContext';
 import { useToast } from '@/context/ToastContext';
@@ -56,15 +57,15 @@ export function ProductDetailPage() {
   }, [slug]);
 
   useDocumentTitle(
-    product ? product.name : 'Piece Not Found',
-    product?.shortDescription,
+    product ? product.seoTitle || product.name : 'Piece Not Found',
+    product?.seoDescription || product?.shortDescription,
   );
 
   if (loading) {
     return (
       <div className="mx-auto max-w-[1440px] px-4 py-14 sm:px-8 lg:px-12">
         <div className="grid animate-pulse grid-cols-1 gap-12 lg:grid-cols-12">
-          <div className="aspect-[3/4] bg-[#F1ECE4] lg:col-span-7" />
+          <div className="aspect-square bg-[#F1ECE4] lg:col-span-7" />
           <div className="space-y-4 lg:col-span-5">
             <div className="h-4 w-1/3 bg-[#F1ECE4]" />
             <div className="h-10 w-3/4 bg-[#F1ECE4]" />
@@ -126,10 +127,11 @@ export function ProductDetailPage() {
       <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
         {/* Left: Product Gallery */}
         <div className="space-y-4 lg:col-span-7">
-          <div className="relative aspect-[3/4] w-full overflow-hidden bg-[#F1ECE4]">
-            <img
+          <div className="relative aspect-square w-full overflow-hidden bg-[#F1ECE4]">
+            <ProductImage
               src={product.images[activeImageIdx] || product.images[0]}
-              alt={product.name}
+              alt={`${product.name} — ${['front view', 'side profile view', 'close-up material detail', 'styled lifestyle view'][activeImageIdx] || `angle ${activeImageIdx + 1}`}`}
+              loading="eager"
               className="h-full w-full object-cover object-center"
             />
             {discount && (
@@ -140,22 +142,22 @@ export function ProductDetailPage() {
           </div>
 
           {product.images.length > 1 && (
-            <div className="grid grid-cols-4 gap-3 sm:grid-cols-5">
+            <div className="grid grid-cols-4 gap-3">
               {product.images.map((img, idx) => (
                 <button
                   key={`${img}-${idx}`}
                   type="button"
                   onClick={() => setActiveImageIdx(idx)}
                   className={cn(
-                    'aspect-[3/4] overflow-hidden border bg-[#F1ECE4] transition-all',
+                    'aspect-square overflow-hidden border bg-[#F1ECE4] transition-all',
                     activeImageIdx === idx
                       ? 'border-[#141413] opacity-100'
                       : 'border-transparent opacity-65 hover:opacity-100',
                   )}
                 >
-                  <img
+                  <ProductImage
                     src={img}
-                    alt={`${product.name} view ${idx + 1}`}
+                    alt={`${product.name} — ${['front view', 'side view', 'detail view', 'lifestyle view'][idx] || `view ${idx + 1}`}`}
                     className="h-full w-full object-cover object-center"
                   />
                 </button>
@@ -168,9 +170,10 @@ export function ProductDetailPage() {
         <div className="lg:col-span-5">
           <div className="sticky top-28 space-y-6">
             <div className="space-y-2 border-b border-[#DFD8CC] pb-6">
-              <div className="flex items-center justify-between">
+              <div className="flex items-center justify-between gap-2">
                 <span className="text-[11px] font-medium uppercase tracking-[0.22em] text-[#B89B6A]">
                   {product.categoryName}
+                  {product.subcategory ? ` · ${product.subcategory}` : ''}
                 </span>
                 <span className="text-[11px] tracking-wider text-[#6B655E]">SKU {product.sku}</span>
               </div>

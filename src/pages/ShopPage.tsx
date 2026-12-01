@@ -36,20 +36,34 @@ export function ShopPage({ mode = 'all' }: ShopPageProps) {
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
   const [categories, setCategories] = useState<Category[]>([]);
   const [collections, setCollections] = useState<Collection[]>([]);
+  const [categoryCounts, setCategoryCounts] = useState<Record<string, number>>({});
+  const [totalModeCount, setTotalModeCount] = useState<number | null>(null);
 
   useEffect(() => {
     let active = true;
-    Promise.all([productService.getCategories(), productService.getCollections()]).then(
-      ([cats, cols]) => {
-        if (!active) return;
-        setCategories(cats);
-        setCollections(cols);
-      },
-    );
+    Promise.all([
+      productService.getCategories(),
+      productService.getCollections(),
+      productService.getProducts({
+        collection: mode === 'collection' ? collectionSlug : undefined,
+        onlyNewArrivals: mode === 'new-arrivals',
+        onlyBestSellers: mode === 'best-sellers',
+      }),
+    ]).then(([cats, cols, modeProducts]) => {
+      if (!active) return;
+      setCategories(cats);
+      setCollections(cols);
+      const counts: Record<string, number> = {};
+      for (const item of modeProducts) {
+        counts[item.categorySlug] = (counts[item.categorySlug] || 0) + 1;
+      }
+      setCategoryCounts(counts);
+      setTotalModeCount(modeProducts.length);
+    });
     return () => {
       active = false;
     };
-  }, []);
+  }, [mode, collectionSlug]);
 
   useEffect(() => {
     setSelectedCategory(searchParams.get('category') || 'all');
@@ -165,7 +179,7 @@ export function ShopPage({ mode = 'all' }: ShopPageProps) {
                 : 'border-[#DFD8CC] bg-transparent text-[#141413] hover:border-[#141413]',
             )}
           >
-            All
+            All{totalModeCount !== null ? ` (${totalModeCount})` : ''}
           </button>
           {categories.map((cat) => (
             <button
@@ -180,6 +194,7 @@ export function ShopPage({ mode = 'all' }: ShopPageProps) {
               )}
             >
               {cat.name}
+              {totalModeCount !== null ? ` (${categoryCounts[cat.slug] ?? 0})` : ''}
             </button>
           ))}
         </div>
