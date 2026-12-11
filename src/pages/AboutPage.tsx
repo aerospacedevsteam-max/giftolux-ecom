@@ -8,7 +8,7 @@ const PILLARS = [
   {
     number: '01',
     title: 'Architectural Simplicity',
-    body: 'Every Giftolux silhouette is stripped of superfluous hardware and logos, letting proportion, stitch cadence, and natural hide grain define the piece.',
+    body: 'Every SHREE GOVIND PURCHASE silhouette is stripped of superfluous hardware and logos, letting proportion, stitch cadence, and natural hide grain define the piece.',
   },
   {
     number: '02',
@@ -24,8 +24,8 @@ const PILLARS = [
 
 export function AboutPage() {
   useDocumentTitle(
-    'About Giftolux',
-    'The philosophy, craftsmanship, and UK company details behind Giftolux.',
+    'About Us',
+    'The philosophy, craftsmanship, and UK company details behind SHREE GOVIND PURCHASE.',
   );
 
   return (
@@ -43,7 +43,7 @@ export function AboutPage() {
               Enduring Objects for the Considered Wardrobe
             </h1>
             <p className="text-sm leading-relaxed text-[#6B655E] sm:text-base">
-              Giftolux was conceived as an antidote to fleeting seasonal excess. Our studio curates
+              SHREE GOVIND PURCHASE was conceived as an antidote to fleeting seasonal excess. Our studio curates
               cohesive collections of structured calfskin bags, fine jewellery, timepieces,
               sunglasses, and luxury gift sets—each crafted to gather patina and meaning over years
               of wear.
@@ -58,7 +58,7 @@ export function AboutPage() {
           <div className="overflow-hidden bg-[#F1ECE4] lg:col-span-6">
             <img
               src="/images/brand-atelier.jpg"
-              alt="Giftolux Craftsmanship"
+              alt="SHREE GOVIND PURCHASE Craftsmanship"
               className="aspect-[4/5] w-full object-cover object-center"
             />
           </div>
@@ -100,7 +100,7 @@ export function AboutPage() {
               United Kingdom Registered Operations
             </h2>
             <p className="text-sm leading-relaxed text-[#6B655E]">
-              Giftolux is operated in the United Kingdom by {COMPANY_DETAILS.platformOperator}.
+              SHREE GOVIND PURCHASE is operated in the United Kingdom by {COMPANY_DETAILS.platformOperator}.
               Our London-registered support desk assists clients with product advice, bespoke gift
               curation, and post-purchase care.
             </p>
@@ -116,7 +116,27 @@ export function AboutPage() {
                 Registered Office: {COMPANY_DETAILS.registeredOffice}
               </p>
               <p className="pt-1 text-xs text-[#6B655E]">
-                Email: {COMPANY_DETAILS.contactEmail} · Tel: {COMPANY_DETAILS.telephone}
+                Website:{' '}
+                <a
+                  href={COMPANY_DETAILS.website}
+                  className="text-[#141413] underline underline-offset-4 hover:text-[#B89B6A]"
+                >
+                  shreegovindpurchase.uk
+                </a>{' '}
+                · Email:{' '}
+                <a
+                  href={`mailto:${COMPANY_DETAILS.contactEmail}`}
+                  className="text-[#141413] underline underline-offset-4 hover:text-[#B89B6A]"
+                >
+                  {COMPANY_DETAILS.contactEmail}
+                </a>{' '}
+                · Tel:{' '}
+                <a
+                  href={`tel:${COMPANY_DETAILS.telephone.replace(/\s+/g, '')}`}
+                  className="text-[#141413] hover:text-[#B89B6A]"
+                >
+                  {COMPANY_DETAILS.telephone}
+                </a>
               </p>
             </div>
             <div>

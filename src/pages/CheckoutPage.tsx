@@ -6,6 +6,7 @@ import { Button } from '@/components/common/Button';
 import { useAuth } from '@/context/AuthContext';
 import { useCart } from '@/context/CartContext';
 import { useToast } from '@/context/ToastContext';
+import { COMPANY_DETAILS } from '@/data/company';
 import { DELIVERY_OPTIONS, FREE_SHIPPING_THRESHOLD } from '@/data/content';
 import { useDocumentTitle } from '@/hooks/useDocumentTitle';
 import { orderService } from '@/services/orderService';
@@ -133,8 +134,16 @@ export function CheckoutPage() {
           </h1>
           <p className="mt-2 text-sm leading-relaxed text-[#6B655E]">
             Your order <strong className="text-[#141413]">{confirmedOrder.orderNumber}</strong> has
-            been received by the Giftolux Atelier. A confirmation summary has been prepared for{' '}
-            <span className="text-[#141413]">{confirmedOrder.customerEmail}</span>.
+            been received by {COMPANY_DETAILS.brandName}. A confirmation summary has been prepared for{' '}
+            <span className="text-[#141413]">{confirmedOrder.customerEmail}</span>. For order
+            assistance, contact{' '}
+            <a
+              href={`mailto:${COMPANY_DETAILS.contactEmail}`}
+              className="text-[#141413] underline underline-offset-4 hover:text-[#B89B6A]"
+            >
+              {COMPANY_DETAILS.contactEmail}
+            </a>
+            .
           </p>
 
           <div className="mt-8 space-y-4 border-y border-[#DFD8CC] py-6">

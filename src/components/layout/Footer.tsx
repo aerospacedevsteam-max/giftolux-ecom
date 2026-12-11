@@ -1,6 +1,7 @@
 import { ArrowRight } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { BrandLogo } from '@/components/common/BrandLogo';
 import { useToast } from '@/context/ToastContext';
 import { COMPANY_DETAILS } from '@/data/company';
 import { FOOTER_NAVIGATION } from '@/data/navigation';
@@ -32,12 +33,9 @@ export function Footer() {
           {/* Brand Column */}
           <div className="space-y-5 lg:col-span-4">
             <div>
-              <Link to="/" className="font-serif text-3xl tracking-[0.26em] text-[#FAF8F5]">
-                GIFTOLUX
+              <Link to="/" aria-label="SHREE GOVIND PURCHASE Home" className="inline-block">
+                <BrandLogo variant="footer" tone="light" />
               </Link>
-              <p className="mt-1 text-[10px] uppercase tracking-[0.32em] text-[#B89B6A]">
-                British Luxury Fashion &amp; Fine Accessories
-              </p>
             </div>
             <p className="max-w-sm text-sm leading-relaxed text-[#FAF8F5]/70">
               Architectural leather goods, fine jewellery, timepieces, and curated gift sets
@@ -70,6 +68,15 @@ export function Footer() {
                   <ArrowRight className="h-3.5 w-3.5" />
                 </button>
               </div>
+              <p className="mt-2 text-[11px] text-[#FAF8F5]/55">
+                Dispatched from {COMPANY_DETAILS.brandName}. Questions?{' '}
+                <a
+                  href={`mailto:${COMPANY_DETAILS.contactEmail}`}
+                  className="underline underline-offset-2 hover:text-[#B89B6A]"
+                >
+                  {COMPANY_DETAILS.contactEmail}
+                </a>
+              </p>
             </form>
           </div>
 
@@ -164,7 +171,14 @@ export function Footer() {
 
             <div className="space-y-1 md:text-right">
               <p>
-                Support:{' '}
+                Official Website:{' '}
+                <a
+                  href={COMPANY_DETAILS.website}
+                  className="text-[#FAF8F5]/90 underline underline-offset-4 hover:text-[#B89B6A]"
+                >
+                  shreegovindpurchase.uk
+                </a>{' '}
+                · Support:{' '}
                 <a
                   href={`mailto:${COMPANY_DETAILS.contactEmail}`}
                   className="text-[#FAF8F5]/90 underline underline-offset-4 hover:text-[#B89B6A]"

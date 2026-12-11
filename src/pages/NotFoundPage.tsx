@@ -11,7 +11,7 @@ export function NotFoundPage() {
       <h1 className="mt-3 font-serif text-5xl font-normal text-[#141413]">Page Not Found</h1>
       <p className="mt-3 text-sm leading-relaxed text-[#6B655E]">
         The salon page you are looking for has moved or no longer exists. Return to the main
-        gallery to continue exploring Giftolux.
+        gallery to continue exploring SHREE GOVIND PURCHASE.
       </p>
       <div className="mt-8 flex gap-3">
         <Link to="/">

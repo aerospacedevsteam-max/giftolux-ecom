@@ -5,6 +5,7 @@ import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { Button } from '@/components/common/Button';
 import { useAuth } from '@/context/AuthContext';
 import { useToast } from '@/context/ToastContext';
+import { COMPANY_DETAILS } from '@/data/company';
 import { useDocumentTitle } from '@/hooks/useDocumentTitle';
 import { orderService } from '@/services/orderService';
 import { profileService } from '@/services/profileService';
@@ -54,7 +55,7 @@ export function AccountPage() {
         <p className="text-[11px] uppercase tracking-[0.24em] text-[#B89B6A]">Private Client</p>
         <h1 className="mt-2 font-serif text-4xl text-[#141413]">Sign In Required</h1>
         <p className="mt-3 text-sm text-[#6B655E]">
-          Sign in to view your Giftolux client profile and order history.
+          Sign in to view your SHREE GOVIND PURCHASE client profile and order history.
         </p>
         <div className="mt-8 flex justify-center gap-3">
           <Link to="/login">
@@ -88,7 +89,7 @@ export function AccountPage() {
 
   const handleSignOut = async () => {
     await signOut();
-    showToast('Signed out of Giftolux', 'info');
+    showToast('Signed out of SHREE GOVIND PURCHASE', 'info');
     navigate('/');
   };
 
@@ -179,6 +180,15 @@ export function AccountPage() {
               <Link to="/wishlist" className="block text-[#141413] underline underline-offset-4">
                 View Saved Wishlist
               </Link>
+              <p className="pt-1">
+                Client Concierge:{' '}
+                <a
+                  href={`mailto:${COMPANY_DETAILS.contactEmail}`}
+                  className="text-[#141413] underline underline-offset-4 hover:text-[#B89B6A]"
+                >
+                  {COMPANY_DETAILS.contactEmail}
+                </a>
+              </p>
             </div>
           </form>
         </div>

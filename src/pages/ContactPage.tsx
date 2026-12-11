@@ -1,4 +1,4 @@
-import { Building2, CheckCircle2, Clock, Mail, MapPin, Phone, ShieldCheck } from 'lucide-react';
+import { Building2, CheckCircle2, Clock, Globe, Mail, MapPin, Phone, ShieldCheck } from 'lucide-react';
 import { useState } from 'react';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
 import { Button } from '@/components/common/Button';
@@ -9,7 +9,10 @@ import { supportService } from '@/services/supportService';
 import { isValidEmail } from '@/utils/validation';
 
 export function ContactPage() {
-  useDocumentTitle('Contact Us & Customer Support');
+  useDocumentTitle(
+    'Contact Us & Customer Support',
+    'Contact SHREE GOVIND PURCHASE customer support at madhur@shreegovindpurchase.uk or +44 7366 631464.',
+  );
   const { showToast } = useToast();
 
   const [name, setName] = useState('');
@@ -41,7 +44,7 @@ export function ContactPage() {
           Customer Support &amp; Client Concierge
         </p>
         <h1 className="mt-2 font-serif text-4xl font-normal text-[#141413] sm:text-5xl">
-          Contact Giftolux
+          Contact SHREE GOVIND PURCHASE
         </h1>
         <p className="mt-2 max-w-2xl text-sm text-[#6B655E]">
           Our UK customer support team is available to assist with order inquiries, product
@@ -83,6 +86,19 @@ export function ContactPage() {
                     className="text-[#6B655E] hover:text-[#141413]"
                   >
                     {COMPANY_DETAILS.telephone}
+                  </a>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3">
+                <Globe className="mt-0.5 h-4 w-4 shrink-0 text-[#B89B6A]" />
+                <div>
+                  <p className="font-medium text-[#141413]">Official Website</p>
+                  <a
+                    href={COMPANY_DETAILS.website}
+                    className="text-[#6B655E] underline underline-offset-4 hover:text-[#141413]"
+                  >
+                    shreegovindpurchase.uk
                   </a>
                 </div>
               </div>
@@ -243,7 +259,15 @@ export function ContactPage() {
 
               <div className="flex items-start gap-2.5 border border-[#DFD8CC] bg-[#F1ECE4]/60 px-4 py-3 text-xs text-[#6B655E]">
                 <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#B89B6A]" />
-                <span>{COMPANY_DETAILS.supportNotice}</span>
+                <span>
+                  {COMPANY_DETAILS.supportNotice} Direct email:{' '}
+                  <a
+                    href={`mailto:${COMPANY_DETAILS.contactEmail}`}
+                    className="font-medium text-[#141413] underline underline-offset-4 hover:text-[#B89B6A]"
+                  >
+                    {COMPANY_DETAILS.contactEmail}
+                  </a>
+                </span>
               </div>
 
               <Button type="submit" size="lg" isLoading={submitting}>

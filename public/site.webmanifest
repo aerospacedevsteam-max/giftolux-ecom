@@ -1,0 +1,18 @@
+{
+  "name": "SHREE GOVIND PURCHASE",
+  "short_name": "SHREE GOVIND PURCHASE",
+  "description": "SHREE GOVIND PURCHASE is a luxury fashion and fine accessories house offering sculpted leather goods, mulberry silk pieces, fine jewellery, and Swiss timepieces.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#141413",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

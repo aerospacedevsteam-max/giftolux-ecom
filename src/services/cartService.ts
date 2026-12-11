@@ -3,8 +3,8 @@ import type { CartItem, CouponCode } from '@/types';
 import { mapRowToProduct } from '@/utils/productMapper';
 import { isSupabaseConfigured, supabase } from '@/utils/supabase';
 
-const CART_STORAGE_KEY = 'giftolux_cart_v1';
-const COUPON_STORAGE_KEY = 'giftolux_coupon_v1';
+const CART_STORAGE_KEY = 'sgp_cart_v1';
+const COUPON_STORAGE_KEY = 'sgp_coupon_v1';
 
 /**
  * Shopping cart & coupon service.

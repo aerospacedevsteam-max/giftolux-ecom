@@ -1,8 +1,17 @@
 import type { Session, User } from '@supabase/supabase-js';
+import { COMPANY_DETAILS } from '@/data/company';
 import type { AuthSession, CustomerProfile } from '@/types';
 import { isSupabaseConfigured, supabase } from '@/utils/supabase';
 
-const SESSION_STORAGE_KEY = 'giftolux_auth_session_v1';
+const SESSION_STORAGE_KEY = 'sgp_auth_session_v1';
+
+function getAuthRedirectUrl(path: string): string {
+  const origin =
+    typeof window !== 'undefined' && window.location?.origin
+      ? window.location.origin
+      : COMPANY_DETAILS.website;
+  return `${origin}${path}`;
+}
 
 function mapSupabaseSession(user: User, session: Session | null): AuthSession {
   const meta = (user.user_metadata || {}) as Record<string, string | undefined>;
@@ -92,6 +101,7 @@ export const authService = {
         email: normalizedEmail,
         password: payload.password,
         options: {
+          emailRedirectTo: getAuthRedirectUrl('/account'),
           data: {
             first_name: payload.firstName.trim(),
             last_name: payload.lastName.trim(),
@@ -126,7 +136,7 @@ export const authService = {
     const normalized = email.trim().toLowerCase();
     if (isSupabaseConfigured) {
       const { error } = await supabase.auth.resetPasswordForEmail(normalized, {
-        redirectTo: `${window.location.origin}/login`,
+        redirectTo: getAuthRedirectUrl('/login'),
       });
       if (error) {
         throw new Error(error.message);

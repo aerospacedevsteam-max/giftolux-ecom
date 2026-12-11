@@ -72,7 +72,7 @@ export function SearchModal() {
       onClick={closeSearch}
       role="dialog"
       aria-modal="true"
-      aria-label="Search Giftolux"
+      aria-label="Search SHREE GOVIND PURCHASE"
     >
       <div
         className="w-full border-b border-[#DFD8CC] bg-[#FAF8F5] px-4 py-6 sm:px-8 lg:px-12"

@@ -2,7 +2,7 @@ import type { CouponCode, FaqItem, Testimonial } from '@/types';
 
 export const COUPON_CODES: CouponCode[] = [
   {
-    code: 'GIFTOLUX10',
+    code: 'SGP10',
     discountType: 'percentage',
     value: 10,
     minOrderAmount: 120,
@@ -62,7 +62,7 @@ export const TESTIMONIALS: Testimonial[] = [
     location: 'Edinburgh, UK',
     productPurchased: 'Céline Double-Faced Cashmere Coat',
     quote:
-      'Impeccable drape and weight. Giftolux understands quiet luxury — nothing loud, only thoughtful craftsmanship and timeless proportions.',
+      'Impeccable drape and weight. SHREE GOVIND PURCHASE understands quiet luxury — nothing loud, only thoughtful craftsmanship and timeless proportions.',
     rating: 5,
   },
   {
@@ -80,7 +80,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     id: 'faq-1',
     category: 'Orders & Gifting',
-    question: 'Does every Giftolux order include signature gift packaging?',
+    question: 'Does every SHREE GOVIND PURCHASE order include signature gift packaging?',
     answer:
       'Yes. Every acquisition arrives nestled in our signature warm-ivory rigid keepsake box with archival tissue, a satin ribbon, and an embossed authenticity card at no additional charge.',
   },
@@ -101,7 +101,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     id: 'faq-4',
     category: 'Materials & Care',
-    question: 'How are Giftolux accessories and leather goods crafted?',
+    question: 'How are SHREE GOVIND PURCHASE accessories and leather goods crafted?',
     answer:
       'Our curated collections feature full-grain vegetable-tanned leather, 18-momme mulberry silk, 18k gold vermeil over recycled sterling silver, and Swiss-movement minimalist dress watches.',
   },
@@ -115,8 +115,8 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     id: 'faq-6',
     category: 'Client Support',
-    question: 'How can I reach Giftolux customer support?',
+    question: 'How can I reach SHREE GOVIND PURCHASE customer support?',
     answer:
-      'You can reach our dedicated UK support team via email at support@giftolux.uk, by telephone at +44 7366 631464, or through our Contact Us form.',
+      'You can reach our dedicated UK support team via email at madhur@shreegovindpurchase.uk, by telephone at +44 7366 631464, or through our Contact Us form.',
   },
 ];

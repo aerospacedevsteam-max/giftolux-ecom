@@ -1,6 +1,33 @@
-# Minimal Supabase CLI configuration for Giftolux
-project_id = "giftolux-ecom"
+# Supabase CLI configuration for SHREE GOVIND PURCHASE
+project_id = "shree-govind-purchase-ecom"
 
 [db.seed]
 enabled = true
 sql_paths = ["./seed.sql"]
+
+[auth]
+site_url = "https://shreegovindpurchase.uk"
+additional_redirect_urls = [
+  "https://shreegovindpurchase.uk/**",
+  "http://localhost:5173/**"
+]
+
+[auth.email.template.confirmation]
+subject = "Confirm Your Account — SHREE GOVIND PURCHASE"
+content_path = "./templates/confirm-signup.html"
+
+[auth.email.template.recovery]
+subject = "Reset Your Password — SHREE GOVIND PURCHASE"
+content_path = "./templates/reset-password.html"
+
+[auth.email.template.magic_link]
+subject = "Your Sign-In Link — SHREE GOVIND PURCHASE"
+content_path = "./templates/magic-link.html"
+
+[auth.email.template.invite]
+subject = "Private Client Invitation — SHREE GOVIND PURCHASE"
+content_path = "./templates/invite.html"
+
+[auth.email.template.email_change]
+subject = "Confirm Email Change — SHREE GOVIND PURCHASE"
+content_path = "./templates/email-change.html"

@@ -21,7 +21,7 @@ const POLICY_CONTENT: Record<
       {
         heading: 'Atelier Preparation & Dispatch',
         paragraphs: [
-          'Every Giftolux order is inspected, wrapped in archival ivory tissue, and placed inside our signature keepsake presentation box prior to shipment. Orders received before 2:00 PM GMT Monday through Friday are dispatched the same working day.',
+          'Every SHREE GOVIND PURCHASE order is inspected, wrapped in archival ivory tissue, and placed inside our signature keepsake presentation box prior to shipment. Orders received before 2:00 PM GMT Monday through Friday are dispatched the same working day.',
         ],
       },
       {
@@ -35,6 +35,7 @@ const POLICY_CONTENT: Record<
         heading: 'Signature Requirement & Insurance',
         paragraphs: [
           'All shipments are fully insured against loss or transit damage until delivered. Direct recipient signature is required upon arrival for orders exceeding £400.',
+          `For dispatch or courier assistance, please contact ${COMPANY_DETAILS.contactEmail}.`,
         ],
       },
     ],
@@ -47,7 +48,7 @@ const POLICY_CONTENT: Record<
       {
         heading: '30-Day Complimentary Returns',
         paragraphs: [
-          'You may return or exchange any eligible Giftolux creation within 30 days of delivery for a full refund to your original payment method or instant house credit, in accordance with UK consumer protection standards.',
+          'You may return or exchange any eligible SHREE GOVIND PURCHASE creation within 30 days of delivery for a full refund to your original payment method or instant house credit, in accordance with UK consumer protection standards.',
         ],
       },
       {
@@ -60,6 +61,7 @@ const POLICY_CONTENT: Record<
         heading: 'Refund Timeline',
         paragraphs: [
           'Once received and inspected by our quality team (typically within 2 working days of arrival), refunds are initiated immediately and post to your statement within 3–5 working days.',
+          `To initiate a return or exchange, please write to ${COMPANY_DETAILS.contactEmail}.`,
         ],
       },
     ],
@@ -84,7 +86,7 @@ const POLICY_CONTENT: Record<
       {
         heading: 'Local Browser Storage',
         paragraphs: [
-          'In this frontend storefront, your shopping bag, wishlist, and session preferences are stored locally in your browser storage for convenience. Giftolux never sells or rents client information to third parties.',
+          'In this storefront, your shopping bag, wishlist, and session preferences are stored locally in your browser storage for convenience. SHREE GOVIND PURCHASE never sells or rents client information to third parties.',
         ],
       },
     ],
@@ -92,24 +94,25 @@ const POLICY_CONTENT: Record<
   terms: {
     title: 'Terms & Conditions',
     eyebrow: 'House Governance',
-    updated: 'Updated November 2026',
+    updated: 'Updated December 2026',
     sections: [
       {
         heading: 'Platform Operator',
         paragraphs: [
-          `The Giftolux website is operated by ${COMPANY_DETAILS.platformOperator}, a company incorporated in the United Kingdom on ${COMPANY_DETAILS.incorporatedDate} under Company Number ${COMPANY_DETAILS.companyNumber}, with its registered office at ${COMPANY_DETAILS.registeredOffice}.`,
+          `The SHREE GOVIND PURCHASE website (${COMPANY_DETAILS.website}) is operated by ${COMPANY_DETAILS.platformOperator}, a company incorporated in the United Kingdom on ${COMPANY_DETAILS.incorporatedDate} under Company Number ${COMPANY_DETAILS.companyNumber}, with its registered office at ${COMPANY_DETAILS.registeredOffice}.`,
         ],
       },
       {
-        heading: 'Use of the Giftolux Digital Salon',
+        heading: 'Use of the SHREE GOVIND PURCHASE Digital Salon',
         paragraphs: [
-          'By accessing or browsing the Giftolux website, you agree to comply with these Terms & Conditions. All product imagery, editorial copy, and designs remain the intellectual property of the operator.',
+          'By accessing or browsing the SHREE GOVIND PURCHASE website, you agree to comply with these Terms & Conditions. All product imagery, editorial copy, and designs remain the intellectual property of the operator.',
         ],
       },
       {
         heading: 'Pricing & Availability',
         paragraphs: [
-          'Many Giftolux editions are produced in small numbered batches. Prices are displayed in GBP (£) and we reserve the right to limit quantities or adjust pricing prior to order confirmation.',
+          'Many SHREE GOVIND PURCHASE editions are produced in small numbered batches. Prices are displayed in GBP (£) and we reserve the right to limit quantities or adjust pricing prior to order confirmation.',
+          `Legal and commercial inquiries may be directed to ${COMPANY_DETAILS.contactEmail}.`,
         ],
       },
     ],
@@ -118,7 +121,28 @@ const POLICY_CONTENT: Record<
 
 export function PolicyPage({ type }: { type: PolicyType }) {
   const doc = POLICY_CONTENT[type];
-  useDocumentTitle(doc.title);
+  useDocumentTitle(
+    doc.title,
+    `${doc.title} for ${COMPANY_DETAILS.brandName} (${COMPANY_DETAILS.website}).`,
+  );
+
+  const renderParagraphWithEmailLink = (text: string) => {
+    const email = COMPANY_DETAILS.contactEmail;
+    if (!text.includes(email)) return text;
+    const parts = text.split(email);
+    return (
+      <>
+        {parts[0]}
+        <a
+          href={`mailto:${email}`}
+          className="font-medium text-[#141413] underline underline-offset-4 hover:text-[#B89B6A]"
+        >
+          {email}
+        </a>
+        {parts.slice(1).join(email)}
+      </>
+    );
+  };
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-10 sm:px-8 lg:py-14">
@@ -140,7 +164,7 @@ export function PolicyPage({ type }: { type: PolicyType }) {
             <h2 className="font-serif text-2xl text-[#141413]">{section.heading}</h2>
             {section.paragraphs.map((p, idx) => (
               <p key={idx} className="text-sm leading-relaxed text-[#6B655E]">
-                {p}
+                {renderParagraphWithEmailLink(p)}
               </p>
             ))}
           </section>
@@ -155,6 +179,21 @@ export function PolicyPage({ type }: { type: PolicyType }) {
             Registered Business Details
           </h2>
           <dl className="mt-4 grid grid-cols-1 gap-3 text-xs sm:grid-cols-2">
+            <div>
+              <dt className="uppercase tracking-[0.14em] text-[#6B655E]">Brand Name</dt>
+              <dd className="mt-0.5 font-medium text-[#141413]">{COMPANY_DETAILS.brandName}</dd>
+            </div>
+            <div>
+              <dt className="uppercase tracking-[0.14em] text-[#6B655E]">Official Website</dt>
+              <dd className="mt-0.5 font-medium text-[#141413]">
+                <a
+                  href={COMPANY_DETAILS.website}
+                  className="underline underline-offset-4 hover:text-[#B89B6A]"
+                >
+                  shreegovindpurchase.uk
+                </a>
+              </dd>
+            </div>
             <div>
               <dt className="uppercase tracking-[0.14em] text-[#6B655E]">Platform Operator</dt>
               <dd className="mt-0.5 font-medium text-[#141413]">

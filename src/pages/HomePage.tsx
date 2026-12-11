@@ -5,6 +5,7 @@ import { Button } from '@/components/common/Button';
 import { SectionHeader } from '@/components/common/SectionHeader';
 import { ProductGrid } from '@/components/products/ProductGrid';
 import { useToast } from '@/context/ToastContext';
+import { COMPANY_DETAILS } from '@/data/company';
 import { TESTIMONIALS } from '@/data/content';
 import { useDocumentTitle } from '@/hooks/useDocumentTitle';
 import { newsletterService } from '@/services/newsletterService';
@@ -15,7 +16,7 @@ import { isValidEmail } from '@/utils/validation';
 export function HomePage() {
   useDocumentTitle(
     'Luxury Fashion & Fine Accessories',
-    'Discover Giftolux: UK luxury fashion accessories, fine jewellery, Swiss timepieces, leather bags, and curated gift collections.',
+    'Discover SHREE GOVIND PURCHASE: UK luxury fashion accessories, fine jewellery, Swiss timepieces, leather bags, and curated gift collections.',
   );
 
   const { showToast } = useToast();
@@ -62,7 +63,7 @@ export function HomePage() {
     const res = await newsletterService.subscribe(newsletterEmail);
     setSubscribedMessage(res.message);
     setNewsletterEmail('');
-    showToast('Subscribed to the Giftolux Private Journal');
+    showToast('Subscribed to the SHREE GOVIND PURCHASE Private Journal');
   };
 
   return (
@@ -72,7 +73,7 @@ export function HomePage() {
         <div className="relative mx-auto min-h-[560px] max-w-[1440px] lg:min-h-[680px]">
           <img
             src="/images/hero-campaign.jpg"
-            alt="Giftolux Autumn Winter Atelier Campaign"
+            alt="SHREE GOVIND PURCHASE Autumn Winter Atelier Campaign"
             className="absolute inset-0 h-full w-full object-cover object-center opacity-85"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#141413]/80 via-[#141413]/40 to-transparent" />
@@ -251,7 +252,7 @@ export function HomePage() {
           <div className="overflow-hidden bg-[#E7E0D5] lg:col-span-6">
             <img
               src="/images/brand-atelier.jpg"
-              alt="Giftolux Craftsmanship"
+              alt="SHREE GOVIND PURCHASE Craftsmanship"
               loading="lazy"
               className="aspect-[4/5] w-full object-cover object-center"
             />
@@ -259,13 +260,13 @@ export function HomePage() {
 
           <div className="space-y-6 lg:col-span-6 lg:pl-4">
             <p className="text-[11px] font-medium uppercase tracking-[0.26em] text-[#B89B6A]">
-              The House of Giftolux
+              The House of SHREE GOVIND PURCHASE
             </p>
             <h2 className="font-serif text-3xl font-normal leading-tight text-[#141413] sm:text-4xl lg:text-5xl">
               Crafted Without Excess. Designed to Endure.
             </h2>
             <p className="text-sm leading-relaxed text-[#6B655E] sm:text-base">
-              Founded on the belief that true elegance whispers, Giftolux brings together
+              Founded on the belief that true elegance whispers, SHREE GOVIND PURCHASE brings together
               architectural calfskin bags, 18k gold vermeil jewellery, Swiss-movement dress watches,
               and bespoke gift sets. Every piece arrives in archival keepsake packaging built to
               honor the ritual of gifting—to someone cherished, or to yourself.
@@ -363,7 +364,7 @@ export function HomePage() {
             Private Invitations
           </p>
           <h2 className="mt-3 font-serif text-3xl font-normal text-[#141413] sm:text-4xl">
-            Join the Giftolux Atelier Journal
+            Join the SHREE GOVIND PURCHASE Atelier Journal
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-[#6B655E]">
             Receive early access to numbered capsule drops, seasonal previews, and 10% off your
@@ -394,6 +395,15 @@ export function HomePage() {
               </Button>
             </form>
           )}
+          <p className="mt-4 text-xs text-[#6B655E]">
+            Client inquiries:{' '}
+            <a
+              href={`mailto:${COMPANY_DETAILS.contactEmail}`}
+              className="text-[#141413] underline underline-offset-4 hover:text-[#B89B6A]"
+            >
+              {COMPANY_DETAILS.contactEmail}
+            </a>
+          </p>
         </div>
       </section>
     </div>

@@ -3,7 +3,7 @@ import type { NavItem } from '@/types';
 export const ANNOUNCEMENTS: string[] = [
   'Complimentary UK Express Delivery on orders over £250 — Signature Atelier Wrapping Included',
   'Autumn / Winter Atelier Edit: Handcrafted leather goods, watches, jewellery & fine gifts',
-  'Enjoy 10% off your first acquisition with privilege code GIFTOLUX10',
+  'Enjoy 10% off your first acquisition with privilege code SGP10',
 ];
 
 export const MAIN_NAVIGATION: NavItem[] = [
@@ -26,7 +26,7 @@ export const FOOTER_NAVIGATION = {
     { label: 'Gift Collections', to: '/shop?category=gift-collections' },
   ],
   house: [
-    { label: 'About Giftolux', to: '/about' },
+    { label: 'About Us', to: '/about' },
     { label: 'Seasonal Collections', to: '/collections' },
     { label: 'Contact Support', to: '/contact' },
     { label: 'Client Care & FAQ', to: '/faq' },

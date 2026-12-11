@@ -1,14 +1,14 @@
 import type { Product } from '@/types';
 
 /**
- * Centralized product catalog for Giftolux (44 curated products across 9 categories).
+ * Centralized product catalog for SHREE GOVIND PURCHASE (44 curated products across 9 categories).
  * Mirrors the Supabase `products` schema (`subcategory`, `seo_title`, `seo_description` included).
  */
 export const PRODUCTS: Product[] = [
   // 1. Bags and Wallets
   {
     id: 'prod-valmont-top-handle',
-    sku: 'GLX-BW-001',
+    sku: 'SGP-BW-001',
     name: 'Valmont Structured Top-Handle',
     slug: 'valmont-structured-top-handle',
     shortDescription: 'Matte full-grain box calfskin handbag with brushed champagne-gold clasp.',
@@ -46,7 +46,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-aurelia-camel-tote',
-    sku: 'GLX-BW-002',
+    sku: 'SGP-BW-002',
     name: 'Aurelia Architectural Suede Tote',
     slug: 'aurelia-architectural-suede-tote',
     shortDescription: 'Cognac camel suede and saddle leather day tote.',
@@ -82,7 +82,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-lumiere-evening-clutch',
-    sku: 'GLX-BW-003',
+    sku: 'SGP-BW-003',
     name: 'Lumière Sculptural Bar Clutch',
     slug: 'lumiere-sculptural-bar-clutch',
     shortDescription: 'Champagne ivory leather evening clutch with gold bar clasp.',
@@ -118,7 +118,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-sloane-bifold-wallet',
-    sku: 'GLX-BW-004',
+    sku: 'SGP-BW-004',
     name: 'Sloane Grained Calfskin Bifold Wallet',
     slug: 'sloane-grained-calfskin-bifold-wallet',
     shortDescription: 'Slim pebbled black calfskin billfold with eight card slots.',
@@ -155,7 +155,7 @@ export const PRODUCTS: Product[] = [
   // 2. Fashion Accessories
   {
     id: 'prod-palais-silk-scarf',
-    sku: 'GLX-FA-005',
+    sku: 'SGP-FA-005',
     name: 'Palais Carré 90 Mulberry Silk Scarf',
     slug: 'palais-carre-90-mulberry-silk-scarf',
     shortDescription: 'Hand-rolled Como mulberry silk twill scarf in ivory & champagne gold.',
@@ -184,14 +184,14 @@ export const PRODUCTS: Product[] = [
       { label: 'Origin', value: 'Printed in Como, Italy' },
       { label: 'Material', value: '100% 18-Momme Mulberry Silk Twill' },
       { label: 'Edge Finish', value: 'Hand-Rolled & Hand-Stitched' },
-      { label: 'Packaging', value: 'Signature Giftolux Keepsake Box' },
+      { label: 'Packaging', value: 'Signature SHREE GOVIND PURCHASE Keepsake Box' },
     ],
     careInstructions: 'Dry clean only. Steam lightly on reverse at low silk setting.',
     createdAt: '2026-11-15T11:00:00Z',
   },
   {
     id: 'prod-fiore-calfskin-belt',
-    sku: 'GLX-FA-006',
+    sku: 'SGP-FA-006',
     name: 'Fiore Sculpted Buckle Calfskin Belt',
     slug: 'fiore-sculpted-buckle-calfskin-belt',
     shortDescription: 'Vegetable-tanned calfskin belt with brushed champagne brass buckle.',
@@ -227,7 +227,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-mayfair-cashmere-wrap',
-    sku: 'GLX-FA-007',
+    sku: 'SGP-FA-007',
     name: 'Mayfair Fringed Cashmere & Silk Travel Wrap',
     slug: 'mayfair-fringed-cashmere-silk-travel-wrap',
     shortDescription: 'Loom-woven cashmere and mulberry silk pashmina wrap in warm terracotta.',
@@ -264,7 +264,7 @@ export const PRODUCTS: Product[] = [
   // 3. Women's Accessories
   {
     id: 'prod-celine-cashmere-coat',
-    sku: 'GLX-WA-008',
+    sku: 'SGP-WA-008',
     name: 'Céline Double-Faced Cashmere Coat',
     slug: 'celine-double-faced-cashmere-coat',
     shortDescription: 'Hand-finished wool-cashmere wrap overcoat in warm oatmeal.',
@@ -301,7 +301,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-biella-cashmere-turtleneck',
-    sku: 'GLX-WA-009',
+    sku: 'SGP-WA-009',
     name: 'Biella Ribbed Cashmere Turtleneck',
     slug: 'biella-ribbed-cashmere-turtleneck',
     shortDescription: 'Fine-gauge Grade-A Mongolian cashmere knit in warm ivory.',
@@ -337,7 +337,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-kensington-silk-mist',
-    sku: 'GLX-WA-010',
+    sku: 'SGP-WA-010',
     name: 'Kensington Botanical Silk & Linen Mist',
     slug: 'kensington-botanical-silk-linen-mist',
     shortDescription: 'Delicate iris, white tea, and neroli wardrobe & fabric mist.',
@@ -371,7 +371,7 @@ export const PRODUCTS: Product[] = [
   // 4. Men's Accessories
   {
     id: 'prod-monarch-charcoal-blazer',
-    sku: 'GLX-MA-011',
+    sku: 'SGP-MA-011',
     name: 'Monarch Single-Breasted Wool Blazer',
     slug: 'monarch-single-breasted-wool-blazer',
     shortDescription: 'Architectural charcoal worsted wool blazer with horn buttons.',
@@ -406,7 +406,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-belgravia-silk-tie',
-    sku: 'GLX-MA-012',
+    sku: 'SGP-MA-012',
     name: 'Belgravia Woven Silk Regimental Tie',
     slug: 'belgravia-woven-silk-regimental-tie',
     shortDescription: 'Seven-fold jacquard mulberry silk necktie in midnight navy & silver.',
@@ -443,7 +443,7 @@ export const PRODUCTS: Product[] = [
   // 5. Jewellery
   {
     id: 'prod-soleil-vermeil-cuff',
-    sku: 'GLX-JW-013',
+    sku: 'SGP-JW-013',
     name: 'Soleil Brushed 18k Gold Cuff & Hoops',
     slug: 'soleil-brushed-18k-gold-cuff-set',
     shortDescription: 'Sculptural brushed 18k gold vermeil open cuff with matching hoops.',
@@ -477,7 +477,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-byzantine-twisted-hoops',
-    sku: 'GLX-JW-014',
+    sku: 'SGP-JW-014',
     name: 'Byzantine Twisted 18k Gold Drop Hoops',
     slug: 'byzantine-twisted-18k-gold-drop-hoops',
     shortDescription: 'Artisan rope-twisted 18k gold hoop earrings with faceted bead.',
@@ -509,7 +509,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-belgrave-signet-band',
-    sku: 'GLX-JW-015',
+    sku: 'SGP-JW-015',
     name: 'Belgrave Polished 18k Gold Signet Band',
     slug: 'belgrave-polished-18k-gold-signet-band',
     shortDescription: 'Architectural flat-profile 18k gold vermeil ring band.',
@@ -544,7 +544,7 @@ export const PRODUCTS: Product[] = [
   // 6. Watches
   {
     id: 'prod-horloge-dress-watch',
-    sku: 'GLX-WT-016',
+    sku: 'SGP-WT-016',
     name: 'Horloge Ultra-Thin Dress Watch',
     slug: 'horloge-ultra-thin-dress-watch',
     shortDescription: 'Swiss quartz timepiece with ivory dial & espresso leather strap.',
@@ -580,7 +580,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-sovereign-chronograph-noir',
-    sku: 'GLX-WT-017',
+    sku: 'SGP-WT-017',
     name: 'Sovereign Obsidian Dial Chronograph Watch',
     slug: 'sovereign-obsidian-dial-chronograph-watch',
     shortDescription: 'Matte obsidian multi-dial chronograph with textured black strap.',
@@ -615,7 +615,7 @@ export const PRODUCTS: Product[] = [
   // 7. Sunglasses
   {
     id: 'prod-verona-tortoise-sunglasses',
-    sku: 'GLX-SG-018',
+    sku: 'SGP-SG-018',
     name: 'Verona Sculptural Acetate Sunglasses',
     slug: 'verona-sculptural-acetate-sunglasses',
     shortDescription: 'Hand-beveled Japanese acetate frames in warm tortoiseshell.',
@@ -651,7 +651,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-riviera-aviator-gunmetal',
-    sku: 'GLX-SG-019',
+    sku: 'SGP-SG-019',
     name: 'Riviera Gunmetal Polarised Aviator Frames',
     slug: 'riviera-gunmetal-polarised-aviator-frames',
     shortDescription: 'Featherlight titanium-alloy aviator frames with polarised green lenses.',
@@ -689,7 +689,7 @@ export const PRODUCTS: Product[] = [
   // 8. Lifestyle Accessories
   {
     id: 'prod-mayfair-amber-candle',
-    sku: 'GLX-LA-020',
+    sku: 'SGP-LA-020',
     name: 'Mayfair Hand-Poured Amber & Cedar Candle',
     slug: 'mayfair-hand-poured-amber-cedar-candle',
     shortDescription: 'Natural soy-beeswax botanical candle with cedarwood wick & brass lid.',
@@ -721,7 +721,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-chelsea-reed-diffuser',
-    sku: 'GLX-LA-021',
+    sku: 'SGP-LA-021',
     name: 'Chelsea Vetiver & Bergamot Reed Diffuser',
     slug: 'chelsea-vetiver-bergamot-reed-diffuser',
     shortDescription: 'Architectural apothecary glass diffuser with matte black charcoal reeds.',
@@ -753,12 +753,12 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-noir-eau-de-parfum',
-    sku: 'GLX-LA-022',
+    sku: 'SGP-LA-022',
     name: 'Noir Sculpted Eau de Parfum Flacon',
     slug: 'noir-sculpted-eau-de-parfum-flacon',
     shortDescription: 'Architectural obsidian glass parfum with smoky oud & white suede notes.',
     description:
-      'Housed in an asymmetrical obsidian glass flacon with a crystal-cut cap, Giftolux Noir Eau de Parfum opens with black pepper and saffron before settling into rich white suede, oud, and ambergris.',
+      'Housed in an asymmetrical obsidian glass flacon with a crystal-cut cap, SHREE GOVIND PURCHASE Noir Eau de Parfum opens with black pepper and saffron before settling into rich white suede, oud, and ambergris.',
     categoryId: 'cat-lifestyle',
     categorySlug: 'lifestyle-accessories',
     categoryName: 'Lifestyle Accessories',
@@ -787,7 +787,7 @@ export const PRODUCTS: Product[] = [
   // 9. Gift Collections
   {
     id: 'prod-signature-fragrance-coffret',
-    sku: 'GLX-GC-023',
+    sku: 'SGP-GC-023',
     name: 'Signature Fragrance & Botanical Gift Coffret',
     slug: 'signature-fragrance-botanical-gift-coffret',
     shortDescription: 'Curated luxury fragrance trio presented in archival ivory gift wrapping.',
@@ -820,7 +820,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-atelier-heritage-gift-box',
-    sku: 'GLX-GC-024',
+    sku: 'SGP-GC-024',
     name: 'Atelier Heritage Silk & Leather Gift Box',
     slug: 'atelier-heritage-silk-leather-gift-box',
     shortDescription: 'Bespoke pairing of rolled mulberry silk, leather swatches & brass clasp keepsake.',
@@ -853,13 +853,13 @@ export const PRODUCTS: Product[] = [
   },
 
   // ===========================================================================
-  // 20 New Seasonal Atelier Releases (GLX-WA-025 .. GLX-GC-044)
+  // 20 New Seasonal Atelier Releases (SGP-WA-025 .. SGP-GC-044)
   // ===========================================================================
 
   // Women's Fashion Accessories (4)
   {
     id: 'prod-seraphina-opera-gloves',
-    sku: 'GLX-WA-025',
+    sku: 'SGP-WA-025',
     name: 'Seraphina Embroidered Kidskin Opera Gloves',
     slug: 'seraphina-embroidered-kidskin-opera-gloves',
     shortDescription: 'Botanical-embroidered alabaster kidskin evening gloves lined in mulberry silk.',
@@ -869,9 +869,9 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'womens-accessories',
     categoryName: "Women's Accessories",
     subcategory: 'Leather & Embroidered Gloves',
-    seoTitle: 'Seraphina Embroidered Kidskin Opera Gloves | Giftolux',
+    seoTitle: 'Seraphina Embroidered Kidskin Opera Gloves | SHREE GOVIND PURCHASE',
     seoDescription:
-      'Hand-embroidered alabaster kidskin opera gloves lined in mulberry silk from Giftolux.',
+      'Hand-embroidered alabaster kidskin opera gloves lined in mulberry silk from SHREE GOVIND PURCHASE.',
     collectionSlugs: ['lumiere-evening', 'atelier-autumn-winter'],
     price: 265,
     salePrice: 215,
@@ -899,7 +899,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-kensington-paisley-shawl',
-    sku: 'GLX-WA-026',
+    sku: 'SGP-WA-026',
     name: 'Kensington Jacquard Paisley Cashmere Shawl',
     slug: 'kensington-jacquard-paisley-cashmere-shawl',
     shortDescription: 'Loom-woven Scottish paisley cashmere & silk ceremonial shawl.',
@@ -909,7 +909,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'womens-accessories',
     categoryName: "Women's Accessories",
     subcategory: 'Cashmere & Silk Shawls',
-    seoTitle: 'Kensington Jacquard Paisley Cashmere Shawl | Giftolux',
+    seoTitle: 'Kensington Jacquard Paisley Cashmere Shawl | SHREE GOVIND PURCHASE',
     seoDescription:
       'Heritage jacquard paisley shawl in fine cashmere and mulberry silk.',
     collectionSlugs: ['atelier-autumn-winter'],
@@ -938,7 +938,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-rosamund-botanical-scarf',
-    sku: 'GLX-WA-027',
+    sku: 'SGP-WA-027',
     name: 'Rosamund Crimson Botanical Carré Scarf',
     slug: 'rosamund-crimson-botanical-carre-scarf',
     shortDescription: 'Archival floral-bordered crimson wool-silk square scarf with rolled edges.',
@@ -948,7 +948,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'womens-accessories',
     categoryName: "Women's Accessories",
     subcategory: 'Silk & Wool Carré Scarves',
-    seoTitle: 'Rosamund Crimson Botanical Carré Scarf | Giftolux',
+    seoTitle: 'Rosamund Crimson Botanical Carré Scarf | SHREE GOVIND PURCHASE',
     seoDescription:
       'Crimson botanical square scarf with archival floral border and hand-rolled hems.',
     collectionSlugs: ['atelier-autumn-winter', 'lumiere-evening'],
@@ -978,7 +978,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-verona-medallion-belt',
-    sku: 'GLX-WA-028',
+    sku: 'SGP-WA-028',
     name: 'Verona Sculpted Medallion Leather Belt',
     slug: 'verona-sculpted-medallion-leather-belt',
     shortDescription: 'Supple full-grain waist belt with artisan-carved silver medallion hardware.',
@@ -988,7 +988,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'womens-accessories',
     categoryName: "Women's Accessories",
     subcategory: 'Sculpted Waist Belts',
-    seoTitle: 'Verona Sculpted Medallion Leather Belt | Giftolux',
+    seoTitle: 'Verona Sculpted Medallion Leather Belt | SHREE GOVIND PURCHASE',
     seoDescription:
       'Italian leather waist belt detailed with carved sterling-tone medallions.',
     collectionSlugs: ['monolith-leather'],
@@ -1019,7 +1019,7 @@ export const PRODUCTS: Product[] = [
   // Men's Accessories (3)
   {
     id: 'prod-mayfair-obsidian-cufflinks',
-    sku: 'GLX-MA-029',
+    sku: 'SGP-MA-029',
     name: 'Mayfair Faceted Obsidian & Gold Cufflinks',
     slug: 'mayfair-faceted-obsidian-gold-cufflinks',
     shortDescription: 'Octagonal faceted black obsidian cufflinks framed in 18k gold-plated brass.',
@@ -1029,7 +1029,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'mens-accessories',
     categoryName: "Men's Accessories",
     subcategory: 'Evening Cufflinks',
-    seoTitle: 'Mayfair Faceted Obsidian & Gold Cufflinks | Giftolux',
+    seoTitle: 'Mayfair Faceted Obsidian & Gold Cufflinks | SHREE GOVIND PURCHASE',
     seoDescription:
       'Luxury black obsidian and 18k gold-plated cufflinks for black-tie tailoring.',
     collectionSlugs: ['horology-gentlemen', 'lumiere-evening'],
@@ -1059,7 +1059,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-savile-silk-bow-tie',
-    sku: 'GLX-MA-030',
+    sku: 'SGP-MA-030',
     name: 'Savile Barathea Self-Tie Silk Bow Tie',
     slug: 'savile-barathea-self-tie-silk-bow-tie',
     shortDescription: 'Hand-balanced black English barathea silk bow tie for black-tie dress.',
@@ -1069,7 +1069,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'mens-accessories',
     categoryName: "Men's Accessories",
     subcategory: 'Black-Tie Neckwear',
-    seoTitle: 'Savile Barathea Self-Tie Silk Bow Tie | Giftolux',
+    seoTitle: 'Savile Barathea Self-Tie Silk Bow Tie | SHREE GOVIND PURCHASE',
     seoDescription:
       'Classic black English barathea silk self-tie bow tie for evening tailoring.',
     collectionSlugs: ['horology-gentlemen', 'lumiere-evening'],
@@ -1098,7 +1098,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-hampton-cognac-driving-gloves',
-    sku: 'GLX-MA-031',
+    sku: 'SGP-MA-031',
     name: 'Hampton Hand-Stitched Nappa Dress Gloves',
     slug: 'hampton-hand-stitched-nappa-dress-gloves',
     shortDescription: 'Saddle-stitched cognac & espresso deer-nappa leather gloves lined in cashmere.',
@@ -1108,7 +1108,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'mens-accessories',
     categoryName: "Men's Accessories",
     subcategory: 'Leather Dress Gloves',
-    seoTitle: 'Hampton Hand-Stitched Nappa Dress Gloves | Giftolux',
+    seoTitle: 'Hampton Hand-Stitched Nappa Dress Gloves | SHREE GOVIND PURCHASE',
     seoDescription:
       'Cashmere-lined cognac leather dress gloves with hand-stitched seams.',
     collectionSlugs: ['monolith-leather', 'horology-gentlemen'],
@@ -1139,7 +1139,7 @@ export const PRODUCTS: Product[] = [
   // Jewellery (3)
   {
     id: 'prod-lumiere-ivory-pearl-necklace',
-    sku: 'GLX-JW-032',
+    sku: 'SGP-JW-032',
     name: 'Lumière Freshwater Pearl Princess Necklace',
     slug: 'lumiere-freshwater-pearl-princess-necklace',
     shortDescription: 'Individually silk-knotted AA+ ivory freshwater pearl strand with 18k vermeil clasp.',
@@ -1149,7 +1149,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'jewellery',
     categoryName: 'Jewellery',
     subcategory: 'Pearl Necklaces',
-    seoTitle: 'Lumière Freshwater Pearl Princess Necklace | Giftolux',
+    seoTitle: 'Lumière Freshwater Pearl Princess Necklace | SHREE GOVIND PURCHASE',
     seoDescription:
       'Hand-knotted AA+ ivory freshwater pearl strand with 18k gold vermeil clasp.',
     collectionSlugs: ['lumiere-evening'],
@@ -1178,7 +1178,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-aureole-champagne-pearl-strand',
-    sku: 'GLX-JW-033',
+    sku: 'SGP-JW-033',
     name: 'Auréole Champagne Pearl Lariat Strand',
     slug: 'aureole-champagne-pearl-lariat-strand',
     shortDescription: 'Warm champagne-gold pearl strand boasting radiant satin lustre.',
@@ -1188,7 +1188,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'jewellery',
     categoryName: 'Jewellery',
     subcategory: 'Golden Pearl Necklaces',
-    seoTitle: 'Auréole Champagne Pearl Lariat Strand | Giftolux',
+    seoTitle: 'Auréole Champagne Pearl Lariat Strand | SHREE GOVIND PURCHASE',
     seoDescription:
       'Lustrous champagne-gold pearl strand necklace crafted for evening sophistication.',
     collectionSlugs: ['lumiere-evening'],
@@ -1217,7 +1217,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-solstice-pave-bangle-set',
-    sku: 'GLX-JW-034',
+    sku: 'SGP-JW-034',
     name: 'Solstice Pavé & Hammered Vermeil Bangle Trio',
     slug: 'solstice-pave-hammered-vermeil-bangle-trio',
     shortDescription: 'Interlocking set of three 18k gold vermeil & pavé crystal evening bangles.',
@@ -1227,9 +1227,9 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'jewellery',
     categoryName: 'Jewellery',
     subcategory: 'Bangles & Bracelets',
-    seoTitle: 'Solstice Pavé & Hammered Vermeil Bangle Trio | Giftolux',
+    seoTitle: 'Solstice Pavé & Hammered Vermeil Bangle Trio | SHREE GOVIND PURCHASE',
     seoDescription:
-      'Three-piece 18k gold vermeil and micro-pavé crystal bangle set by Giftolux.',
+      'Three-piece 18k gold vermeil and micro-pavé crystal bangle set by SHREE GOVIND PURCHASE.',
     collectionSlugs: ['lumiere-evening'],
     price: 380,
     salePrice: 325,
@@ -1259,7 +1259,7 @@ export const PRODUCTS: Product[] = [
   // Watches (3)
   {
     id: 'prod-belgravia-roman-gold-watch',
-    sku: 'GLX-WT-035',
+    sku: 'SGP-WT-035',
     name: 'Belgravia Roman 18k Gold Dress Watch',
     slug: 'belgravia-roman-18k-gold-dress-watch',
     shortDescription: 'Ultra-thin Swiss dress timepiece with silvered Roman dial & sapphire crystal.',
@@ -1269,7 +1269,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'watches',
     categoryName: 'Watches',
     subcategory: 'Swiss Dress Timepieces',
-    seoTitle: 'Belgravia Roman 18k Gold Dress Watch | Giftolux',
+    seoTitle: 'Belgravia Roman 18k Gold Dress Watch | SHREE GOVIND PURCHASE',
     seoDescription:
       'Classic Roman-dial Swiss dress watch with 18k gold finish and sapphire crystal.',
     collectionSlugs: ['horology-gentlemen'],
@@ -1298,7 +1298,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-elliptique-champagne-watch',
-    sku: 'GLX-WT-036',
+    sku: 'SGP-WT-036',
     name: 'Elliptique Champagne Oval Watch',
     slug: 'elliptique-champagne-oval-watch',
     shortDescription: 'Golden-ratio oval dress case with sunburst champagne dial & tan calfskin strap.',
@@ -1308,7 +1308,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'watches',
     categoryName: 'Watches',
     subcategory: 'Oval Dress Watches',
-    seoTitle: 'Elliptique Champagne Oval Watch | Giftolux',
+    seoTitle: 'Elliptique Champagne Oval Watch | SHREE GOVIND PURCHASE',
     seoDescription:
       'Sculptural oval dress watch with sunburst champagne dial and Swiss quartz calibre.',
     collectionSlugs: ['horology-gentlemen', 'lumiere-evening'],
@@ -1330,14 +1330,14 @@ export const PRODUCTS: Product[] = [
     specifications: [
       { label: 'Case Profile', value: '6.1 mm Ultra-Slim Oval Gold PVD Steel' },
       { label: 'Strap', value: 'Quick-Release Full-Grain Calfskin' },
-      { label: 'Guarantee', value: '2-Year Giftolux Horology Warranty' },
+      { label: 'Guarantee', value: '2-Year SHREE GOVIND PURCHASE Horology Warranty' },
     ],
     careInstructions: 'Avoid magnetic fields and wipe case gently with lint-free chamois.',
     createdAt: '2026-11-28T12:45:00Z',
   },
   {
     id: 'prod-montclair-silver-mesh-watch',
-    sku: 'GLX-WT-037',
+    sku: 'SGP-WT-037',
     name: 'Montclair Silver Milanese Mesh Watch',
     slug: 'montclair-silver-milanese-mesh-watch',
     shortDescription: 'Brushed 316L stainless steel timepiece with finely woven Milanese bracelet.',
@@ -1347,7 +1347,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'watches',
     categoryName: 'Watches',
     subcategory: 'Milanese Steel Watches',
-    seoTitle: 'Montclair Silver Milanese Mesh Watch | Giftolux',
+    seoTitle: 'Montclair Silver Milanese Mesh Watch | SHREE GOVIND PURCHASE',
     seoDescription:
       'Minimalist stainless steel wristwatch with breathable Milanese mesh bracelet.',
     collectionSlugs: ['horology-gentlemen'],
@@ -1378,7 +1378,7 @@ export const PRODUCTS: Product[] = [
   // Bags & Wallets (3)
   {
     id: 'prod-hartford-stitched-cognac-wallet',
-    sku: 'GLX-BW-038',
+    sku: 'SGP-BW-038',
     name: 'Hartford Hand-Stitched Bridle Bifold Wallet',
     slug: 'hartford-hand-stitched-bridle-bifold-wallet',
     shortDescription: 'Vegetable-tanned cognac bridle leather wallet with waxed linen saddle stitching.',
@@ -1388,7 +1388,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'bags-and-wallets',
     categoryName: 'Bags and Wallets',
     subcategory: 'Leather Wallets & Cardholders',
-    seoTitle: 'Hartford Hand-Stitched Bridle Bifold Wallet | Giftolux',
+    seoTitle: 'Hartford Hand-Stitched Bridle Bifold Wallet | SHREE GOVIND PURCHASE',
     seoDescription:
       'Hand-stitched English bridle leather bifold wallet in rich cognac patina finish.',
     collectionSlugs: ['monolith-leather', 'horology-gentlemen'],
@@ -1417,7 +1417,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-caledonia-weekender-duffel',
-    sku: 'GLX-BW-039',
+    sku: 'SGP-BW-039',
     name: 'Caledonia Heritage Leather Weekender Duffel',
     slug: 'caledonia-heritage-leather-weekender-duffel',
     shortDescription: 'Cabin-sized supple tan travel holdall with solid brass buckles & shoulder strap.',
@@ -1427,7 +1427,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'bags-and-wallets',
     categoryName: 'Bags and Wallets',
     subcategory: 'Weekender & Travel Bags',
-    seoTitle: 'Caledonia Heritage Leather Weekender Duffel | Giftolux',
+    seoTitle: 'Caledonia Heritage Leather Weekender Duffel | SHREE GOVIND PURCHASE',
     seoDescription:
       'Full-grain tan leather weekender duffel holdall crafted for refined cabin travel.',
     collectionSlugs: ['monolith-leather'],
@@ -1452,12 +1452,12 @@ export const PRODUCTS: Product[] = [
       { label: 'Hardware', value: 'Cast Solid Brass Buckles & Zipper' },
       { label: 'Dimensions', value: '50 × 28 × 24 cm (Airline Cabin Compliant)' },
     ],
-    careInstructions: 'Stuff softly with tissue when stored inside the Giftolux travel dust cover.',
+    careInstructions: 'Stuff softly with tissue when stored inside the SHREE GOVIND PURCHASE travel dust cover.',
     createdAt: '2026-11-28T13:45:00Z',
   },
   {
     id: 'prod-amalfi-quilted-crossbody',
-    sku: 'GLX-BW-040',
+    sku: 'SGP-BW-040',
     name: 'Amalfi Quilted Calfskin Chain Crossbody',
     slug: 'amalfi-quilted-calfskin-chain-crossbody',
     shortDescription: 'Diamond-quilted blush rose lambskin crossbody with signature gold twist-lock.',
@@ -1467,7 +1467,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'bags-and-wallets',
     categoryName: 'Bags and Wallets',
     subcategory: 'Crossbody & Shoulder Bags',
-    seoTitle: 'Amalfi Quilted Calfskin Chain Crossbody | Giftolux',
+    seoTitle: 'Amalfi Quilted Calfskin Chain Crossbody | SHREE GOVIND PURCHASE',
     seoDescription:
       'Blush quilted leather chain crossbody handbag with brushed gold turnlock hardware.',
     collectionSlugs: ['lumiere-evening', 'monolith-leather'],
@@ -1498,7 +1498,7 @@ export const PRODUCTS: Product[] = [
   // Sunglasses (2)
   {
     id: 'prod-palermo-folding-tortoiseshell',
-    sku: 'GLX-SG-041',
+    sku: 'SGP-SG-041',
     name: 'Palermo Folding Tortoiseshell Sunglasses',
     slug: 'palermo-folding-tortoiseshell-sunglasses',
     shortDescription: 'Italian folding tortoiseshell acetate frames with sky-blue mineral UV lenses.',
@@ -1508,7 +1508,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'sunglasses',
     categoryName: 'Sunglasses',
     subcategory: 'Folding Acetate Frames',
-    seoTitle: 'Palermo Folding Tortoiseshell Sunglasses | Giftolux',
+    seoTitle: 'Palermo Folding Tortoiseshell Sunglasses | SHREE GOVIND PURCHASE',
     seoDescription:
       'Articulated Italian tortoiseshell folding sunglasses with polarized UV400 lenses.',
     collectionSlugs: ['horology-gentlemen', 'atelier-autumn-winter'],
@@ -1538,7 +1538,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-vermont-oval-noir-sunglasses',
-    sku: 'GLX-SG-042',
+    sku: 'SGP-SG-042',
     name: 'Vermont Matte Obsidian Oval Sunglasses',
     slug: 'vermont-matte-obsidian-oval-sunglasses',
     shortDescription: 'Architectural oval noir sunglasses with sculpted wide temples & UV400 shield.',
@@ -1548,7 +1548,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'sunglasses',
     categoryName: 'Sunglasses',
     subcategory: 'Minimalist Oval Frames',
-    seoTitle: 'Vermont Matte Obsidian Oval Sunglasses | Giftolux',
+    seoTitle: 'Vermont Matte Obsidian Oval Sunglasses | SHREE GOVIND PURCHASE',
     seoDescription:
       'Matte black sculpted oval sunglasses with Japanese acetate and UV400 protection.',
     collectionSlugs: ['monolith-leather'],
@@ -1579,7 +1579,7 @@ export const PRODUCTS: Product[] = [
   // Lifestyle & Gift Accessories (2)
   {
     id: 'prod-riviera-woven-panama-hat',
-    sku: 'GLX-LA-043',
+    sku: 'SGP-LA-043',
     name: 'Riviera Hand-Woven Straw Panama Hat',
     slug: 'riviera-hand-woven-straw-panama-hat',
     shortDescription: 'Fine hand-plaited natural toquilla straw sun hat trimmed with black grosgrain ribbon.',
@@ -1589,7 +1589,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'lifestyle-accessories',
     categoryName: 'Lifestyle Accessories',
     subcategory: 'Resort & Sun Lifestyle',
-    seoTitle: 'Riviera Hand-Woven Straw Panama Hat | Giftolux',
+    seoTitle: 'Riviera Hand-Woven Straw Panama Hat | SHREE GOVIND PURCHASE',
     seoDescription:
       'Breathable hand-woven toquilla straw Panama sun hat trimmed in black grosgrain ribbon.',
     collectionSlugs: ['atelier-autumn-winter'],
@@ -1618,7 +1618,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'prod-imperial-gold-ribbon-gift-box',
-    sku: 'GLX-GC-044',
+    sku: 'SGP-GC-044',
     name: 'Imperial Champagne Ribbon Signature Gift Box',
     slug: 'imperial-champagne-ribbon-signature-gift-box',
     shortDescription: 'Heirloom champagne-gold keepsake box tied with heavy satin ribbon & wax seal card.',
@@ -1628,7 +1628,7 @@ export const PRODUCTS: Product[] = [
     categorySlug: 'gift-collections',
     categoryName: 'Gift Collections',
     subcategory: 'Luxury Presentation Coffrets',
-    seoTitle: 'Imperial Champagne Ribbon Signature Gift Box | Giftolux',
+    seoTitle: 'Imperial Champagne Ribbon Signature Gift Box | SHREE GOVIND PURCHASE',
     seoDescription:
       'Curated luxury keepsake gift box tied with champagne gold satin ribbon and brass memento.',
     collectionSlugs: ['lumiere-evening'],

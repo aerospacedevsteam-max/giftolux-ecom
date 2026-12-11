@@ -54,7 +54,7 @@ export function RegisterPage() {
         showToast('Account created. Please check your email to confirm your address.', 'info');
         navigate('/login');
       } else {
-        showToast('Your Giftolux client profile has been created');
+        showToast('Your SHREE GOVIND PURCHASE client profile has been created');
         navigate('/account');
       }
     } catch (err) {

@@ -96,7 +96,7 @@ export function CartPage() {
                   htmlFor="coupon-code"
                   className="block text-[10px] font-medium uppercase tracking-[0.2em] text-[#6B655E]"
                 >
-                  Atelier Privilege Code (Try GIFTOLUX10)
+                  Atelier Privilege Code (Try SGP10)
                 </label>
                 <div className="flex gap-2">
                   <input

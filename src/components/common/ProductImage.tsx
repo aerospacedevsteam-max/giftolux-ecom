@@ -15,8 +15,8 @@ const DEFAULT_FALLBACK =
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
       <rect width="800" height="800" fill="#F1ECE4"/>
       <rect x="48" y="48" width="704" height="704" stroke="#DFD8CC" stroke-width="2"/>
-      <text x="400" y="392" text-anchor="middle" fill="#6B655E" font-family="Georgia, serif" font-size="28" letter-spacing="8">GIFTOLUX</text>
-      <text x="400" y="428" text-anchor="middle" fill="#B89B6A" font-family="sans-serif" font-size="12" letter-spacing="4">LONDON ATELIER</text>
+      <text x="400" y="392" text-anchor="middle" fill="#6B655E" font-family="Georgia, serif" font-size="20" letter-spacing="5">SHREE GOVIND PURCHASE</text>
+      <text x="400" y="428" text-anchor="middle" fill="#B89B6A" font-family="sans-serif" font-size="11" letter-spacing="4">LONDON · FINE GOODS</text>
     </svg>`,
   );
 

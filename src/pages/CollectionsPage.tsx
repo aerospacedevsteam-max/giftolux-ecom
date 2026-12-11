@@ -10,7 +10,7 @@ import type { Collection, Product } from '@/types';
 export function CollectionsPage() {
   useDocumentTitle(
     'Seasonal Collections',
-    'Discover Giftolux curated editorial collections across leather craft, tailoring, and evening objects.',
+    'Discover SHREE GOVIND PURCHASE curated editorial collections across leather craft, tailoring, and evening objects.',
   );
 
   const [collections, setCollections] = useState<Collection[]>([]);
@@ -39,7 +39,7 @@ export function CollectionsPage() {
           Editorial Capsules
         </p>
         <h1 className="mt-2 font-serif text-4xl font-normal text-[#141413] sm:text-5xl">
-          Giftolux Collections
+          SHREE GOVIND PURCHASE Collections
         </h1>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#6B655E]">
           Each capsule brings together complementary textures—from vegetable-tanned leather to

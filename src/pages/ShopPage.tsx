@@ -99,7 +99,7 @@ export function ShopPage({ mode = 'all' }: ShopPageProps) {
     }
     return {
       title: 'The Complete Collection',
-      eyebrow: 'Giftolux Archive',
+      eyebrow: 'SHREE GOVIND PURCHASE Archive',
       description:
         'Explore handcrafted leather goods, refined tailoring, fine jewelry, and timeless objects.',
     };

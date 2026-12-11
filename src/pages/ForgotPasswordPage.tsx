@@ -40,7 +40,7 @@ export function ForgotPasswordPage() {
             Reset Password
           </h1>
           <p className="mt-2 text-xs text-[#6B655E]">
-            Enter the email address associated with your Giftolux profile.
+            Enter the email address associated with your SHREE GOVIND PURCHASE profile.
           </p>
         </div>
 

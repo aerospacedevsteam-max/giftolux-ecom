@@ -33,7 +33,7 @@ export function LoginPage() {
     try {
       setLoading(true);
       await signIn(email, password);
-      showToast('Welcome back to Giftolux');
+      showToast('Welcome back to SHREE GOVIND PURCHASE');
       navigate('/account');
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Unable to sign in.');
@@ -112,7 +112,7 @@ export function LoginPage() {
         </form>
 
         <div className="mt-6 border-t border-[#DFD8CC] pt-6 text-center text-xs text-[#6B655E]">
-          New to the House of Giftolux?{' '}
+          New to SHREE GOVIND PURCHASE?{' '}
           <Link
             to="/register"
             className="font-medium text-[#141413] underline underline-offset-4 hover:text-[#B89B6A]"

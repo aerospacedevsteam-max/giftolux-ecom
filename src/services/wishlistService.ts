@@ -2,7 +2,7 @@ import type { WishlistItem } from '@/types';
 import { mapRowToProduct } from '@/utils/productMapper';
 import { isSupabaseConfigured, supabase } from '@/utils/supabase';
 
-const WISHLIST_STORAGE_KEY = 'giftolux_wishlist_v1';
+const WISHLIST_STORAGE_KEY = 'sgp_wishlist_v1';
 
 /**
  * Wishlist persistence service.

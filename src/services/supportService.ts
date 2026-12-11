@@ -1,6 +1,6 @@
 import { isSupabaseConfigured, supabase } from '@/utils/supabase';
 
-const INQUIRIES_STORAGE_KEY = 'giftolux_support_inquiries_v1';
+const INQUIRIES_STORAGE_KEY = 'sgp_support_inquiries_v1';
 
 export interface SupportInquiryPayload {
   name: string;

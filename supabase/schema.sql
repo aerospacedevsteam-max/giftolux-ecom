@@ -1,5 +1,5 @@
 -- =============================================================================
--- Giftolux E-Commerce Database Schema for Supabase (PostgreSQL)
+-- SHREE GOVIND PURCHASE E-Commerce Database Schema for Supabase (PostgreSQL)
 -- Platform Operator: SHREE GOVIND AGRO AND DEVELOPER LTD. (Company No. 16976893)
 -- Safe to run multiple times (uses IF NOT EXISTS / DROP POLICY IF EXISTS).
 -- =============================================================================

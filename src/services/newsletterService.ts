@@ -1,6 +1,6 @@
 import { isSupabaseConfigured, supabase } from '@/utils/supabase';
 
-const NEWSLETTER_STORAGE_KEY = 'giftolux_newsletter_v1';
+const NEWSLETTER_STORAGE_KEY = 'sgp_newsletter_v1';
 
 /**
  * Newsletter subscription service.
@@ -32,14 +32,14 @@ export const newsletterService = {
       }
       return {
         success: true,
-        message: 'You are already inscribed in the Giftolux Private Journal.',
+        message: 'You are already inscribed in the SHREE GOVIND PURCHASE Private Journal.',
       };
     }
 
     localStorage.setItem(NEWSLETTER_STORAGE_KEY, JSON.stringify([...existing, normalized]));
     return {
       success: true,
-      message: 'Welcome to the House of Giftolux. Enjoy 10% off with code GIFTOLUX10.',
+      message: 'Welcome to SHREE GOVIND PURCHASE. Enjoy 10% off with code SGP10.',
     };
   },
 

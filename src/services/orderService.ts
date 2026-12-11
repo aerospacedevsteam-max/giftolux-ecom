@@ -2,7 +2,7 @@ import type { CartItem, DeliveryMethod, OrderRecord, PaymentMethod, ShippingAddr
 import { getEffectivePrice } from '@/utils/format';
 import { isSupabaseConfigured, supabase } from '@/utils/supabase';
 
-const ORDERS_STORAGE_KEY = 'giftolux_orders_v1';
+const ORDERS_STORAGE_KEY = 'sgp_orders_v1';
 
 /**
  * Order repository service.
@@ -29,7 +29,7 @@ export const orderService = {
 
     const order: OrderRecord = {
       id: orderId,
-      orderNumber: `GLX-${randomRef}`,
+      orderNumber: `SGP-${randomRef}`,
       customerEmail: params.shippingAddress.email.trim().toLowerCase(),
       shippingAddress: params.shippingAddress,
       deliveryMethod: params.deliveryMethod,
